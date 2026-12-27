@@ -4,7 +4,7 @@
 
 package:
   name: r-finalfit
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 480bf93724b66a1565699c4c6411a2b509ef740984f8ba8320621784181dd3a2
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
